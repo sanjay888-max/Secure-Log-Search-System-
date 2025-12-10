@@ -1,0 +1,20 @@
+[2025-01-15 09:15:23] INFO: System startup completed successfully
+[2025-01-15 09:16:45] WARNING: High CPU usage detected on server-01
+[2025-01-15 09:18:12] ERROR: Database connection failed - timeout after 30s
+[2025-01-15 09:19:33] INFO: User authentication successful for admin@company.com
+[2025-01-15 09:21:07] CRITICAL: Security alert - Multiple failed login attempts detected
+[2025-01-15 09:22:18] INFO: Backup process initiated for database cluster
+[2025-01-15 09:24:55] ERROR: Network failure detected on interface eth0
+[2025-01-15 09:26:12] WARNING: Disk space running low on /var/log partition
+[2025-01-15 09:28:33] INFO: Load balancer health check passed
+[2025-01-15 09:30:44] ERROR: Application crash detected in payment service
+[2025-01-15 09:32:15] INFO: Auto-scaling triggered - adding 2 new instances
+[2025-01-15 09:34:28] ALERT: Unusual traffic pattern detected from IP 192.168.1.100
+[2025-01-15 09:36:41] INFO: Cache cleared successfully
+[2025-01-15 09:38:52] WARNING: SSL certificate expires in 7 days
+[2025-01-15 09:40:13] ERROR: Memory leak detected in user session handler
+[2025-01-15 09:42:24] INFO: Scheduled maintenance window started
+[2025-01-15 09:44:35] FAILURE: Backup verification failed - corrupted archive detected
+[2025-01-15 09:46:46] INFO: System performance metrics within normal range
+[2025-01-15 09:48:57] ERROR: API rate limit exceeded for client ID 12345
+[2025-01-15 09:50:08] INFO: Maintenance window completed successfully
